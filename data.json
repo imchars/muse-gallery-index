@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T02:22:00+08:00",
+  "syncedAt": "2026-12-12T03:36:00+08:00",
   "photos": [
     {
       "id": 244,
@@ -754,6 +754,16 @@
   ],
   "updates": [
     {
+      "id": 93,
+      "title": "TWICE 在 Billboard 2026 年終 Top Tours 榜單排名 #11，成為唯一上榜的 K-Pop 女團，並打破 Oricon 紀錄",
+      "members": [
+        "twice"
+      ],
+      "date": "2026-12-11T19:22:09.522Z",
+      "source": "insideseoul.app",
+      "url": "https://insideseoul.app/magazine/twice-billboard-top-tours-2026-oricon-record"
+    },
+    {
       "id": 87,
       "title": "TWICE 入選 Billboard 年終「Top Tours」排行榜",
       "members": [
@@ -1349,16 +1359,6 @@
         "momo"
       ],
       "date": "2026-12-05T21:00:01.000Z",
-      "source": "Instagram 官方",
-      "url": ""
-    },
-    {
-      "id": 37,
-      "title": "",
-      "members": [
-        "sana"
-      ],
-      "date": "2026-12-05T19:22:34.000Z",
       "source": "Instagram 官方",
       "url": ""
     }
